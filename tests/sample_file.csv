@@ -1,0 +1,4 @@
+id,name,address_city,address_zip,skills
+1,田中太郎,東京,100-0001,"[""Rust"",""Python""]"
+2,佐藤花子,大阪,530-0001,"[""JavaScript"",""TypeScript"",""React""]"
+3,鈴木一郎,名古屋,450-0001,"[""Go""]"
